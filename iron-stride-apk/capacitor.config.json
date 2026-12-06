@@ -1,0 +1,7 @@
+{
+  "appId": "com.ironstride.tracker",
+  "appName": "Iron & Stride",
+  "webDir": "www",
+  "backgroundColor": "#09090b",
+  "android": { "allowMixedContent": false }
+}
